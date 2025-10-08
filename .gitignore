@@ -1,0 +1,16 @@
+# Compiled objects
+*.o
+*.obj
+
+# Built extensions
+*.so
+*.dll
+*.dylib
+
+# LuaRocks build artifacts
+*.rock
+*.rockspec.lock
+/luarocks.lock
+
+# Temporary build output
+/tmp/
